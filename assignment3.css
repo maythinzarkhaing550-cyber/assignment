@@ -1,0 +1,179 @@
+.home{
+    background-color: white;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: antiquewhite;
+    height: 97vh;
+    align-items: center;
+}
+.left img{
+    width: 350px;
+    height: 300px;
+}
+.profile1 img{
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+.profile1{
+    display: flex;
+    margin-left: 10px;
+}
+.left{
+    background-color: white;
+    box-shadow: 1px 3px 5px gray;
+    border-radius: 20px;
+    width: 350px;
+    height: 600px;
+    overflow: hidden;
+    margin-left: 150px;
+}
+.profile1info h3{
+    margin: -0px;
+    margin-left: 10px;
+}
+.profile1info p{
+    margin-top: 5px;
+}
+
+.left button{
+    background-color: rgb(169, 158, 13);
+    color: white;
+    margin-top: 20px;
+    width: 100px;
+    height: 30px;
+    border-radius: 10px;
+    margin-left: 20px;
+    border: none;
+}
+.left p{
+    font-size: 18px;
+    margin-left: 10px;
+}
+.left h2{
+    margin-left: 10px;
+    font-size: 23px;
+}
+.middle img{
+    width: 350px;
+    height: 300px;
+}
+.profile2 img{
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+.profile2{
+   display: flex; 
+   margin-left: 10px;
+}
+.middle{
+    background-color: white;
+    box-shadow: 1px 3px 5px gray;
+    border-radius: 20px;
+    width: 350px;
+    height: 600px;
+    overflow: hidden;
+}
+.profile2info h3{
+    margin: -0px;
+    margin-left: 10px;
+}
+.profile2info p{
+    margin-top: 5px;
+}
+.middle button{
+    background-color: green;
+    color: white;
+    margin-top: 20px;
+    width: 100px;
+    height: 30px;
+    border-radius: 10px;
+    margin-left: 20px;
+    border: none;
+}
+.middle p{
+    font-size: 18px;
+    margin-left: 10px;
+}
+.middle h2{
+    margin-left: 10px;
+    font-size: 23px;
+}
+.right img{
+    width: 350px;
+    height: 300px;
+}
+.profile3 img{
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+.profile3{
+    display: flex;
+    margin-left: 10px;
+}
+.right{
+    background-color: white;
+    box-shadow: 1px 3px 5px gray;
+    border-radius: 20px;
+    width: 350px;
+    height: 600px;
+    overflow: hidden;
+    margin-right: 150px;
+}
+.profile3info h3{
+    margin: -0px;
+    margin-left: 10px;
+}
+.profile3info p{
+    margin-top: 5px;
+}
+.right button{
+    background-color: brown;
+    color: white;
+    margin-top: 20px;
+    width: 100px;
+    height: 30px;
+    border-radius: 10px;
+    margin-left: 20px;
+    border: none;
+}
+.right p{
+    font-size: 18px;
+    margin-left: 10px;
+}
+.right h2{
+    margin-left: 10px;
+    font-size: 23px;
+}
+@media(max-width:500px){
+    .home{
+        flex-direction: column;
+        align-items: center;
+        height: 100%;
+    }
+    .left{
+        margin: 20px 0px;
+    }
+    .middle{
+       margin: 20px 0px;
+        
+    }
+    .right{
+        margin: 20px 0px;
+        
+    }
+}
+.left:hover{
+    transform: translateY(-10px);
+    cursor: pointer;
+}
+.middle:hover{
+    transform: translateY(-10px);
+    cursor: pointer;
+}
+.right:hover{
+    transform: translateY(-10px);
+    cursor: pointer;
+}
